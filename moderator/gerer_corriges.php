@@ -1,0 +1,1 @@
+<?php require_once "../user/gerer_corriges.php" ?>

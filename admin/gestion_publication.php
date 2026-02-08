@@ -1,0 +1,1 @@
+<?php require_once "../moderator/gestion_publication.php" ?>

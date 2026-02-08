@@ -1,0 +1,1 @@
+<?php require_once "../user/gestion_favoris.php" ?>

@@ -1,0 +1,1 @@
+<?php require_once "../moderator/notifications.php" ?>
